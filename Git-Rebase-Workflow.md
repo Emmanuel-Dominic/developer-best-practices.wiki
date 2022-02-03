@@ -1,0 +1,1 @@
+Moved to https://github.com/Emmanuel-Dominic/developer-best-practices/wiki/Git-Workflow
